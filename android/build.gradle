@@ -4,8 +4,11 @@ buildscript {
         minSdkVersion = 24
         compileSdkVersion = 36
         targetSdkVersion = 36
-        ndkVersion = "27.1.12297006"
+    ndkVersion = "25.2.9519653"
         kotlinVersion = "2.1.20"
+        DocumentScanner_compileSdkVersion = 36
+        DocumentScanner_targetSdkVersion = 36
+        DocumentScanner_minSdkVersion = 24
     }
     repositories {
         google()
